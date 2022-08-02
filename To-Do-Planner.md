@@ -27,7 +27,7 @@ A To-Do checklist application, mainly for daily tasks which gets refreshed every
 ***
 
 ## Architecture Diagram
-![Architecture Diagram](https://github.com/sngrmvj/todo-ui/blob/41cd34d0d7444984ccc341702f0479915845c809/src/assets/To%20Do%20Tasks%20architecture%20diagram.png)
+![Architecture Diagram](https://github.com/sngrmvj/todo/blob/main/TodoUI/src/assets/To%20Do%20Tasks%20architecture%20diagram.png)
 
 ***
 
@@ -89,23 +89,23 @@ A To-Do checklist application, mainly for daily tasks which gets refreshed every
 
 ## Repo Links
 * User Interface
-  * Link - https://github.com/sngrmvj/todo-ui
+  * Link - https://github.com/sngrmvj/todo/tree/main/TodoUI
 * Authentication Server
-  * Link - https://github.com/sngrmvj/todo-auth
+  * Link - https://github.com/sngrmvj/todo/tree/main/TodoAuth
 * Task Management Server
-  * Link - https://github.com/sngrmvj/todo-lists
+  * Link - https://github.com/sngrmvj/todo/tree/main/TodoLists
 
 
 ***
 
 ## Snapshots
-![Splash screen](https://github.com/sngrmvj/todo/TodoUI/blob/0de4db9eacb3f5c0c494e637a32acc947cca5494/src/assets/Splashscreen.png)
-![Main Page](https://github.com/sngrmvj/todo-ui/blob/0de4db9eacb3f5c0c494e637a32acc947cca5494/src/assets/Intro.png)
-![Sign Up](https://github.com/sngrmvj/todo-ui/blob/0de4db9eacb3f5c0c494e637a32acc947cca5494/src/assets/signup.png)
-![Log In](https://github.com/sngrmvj/todo-ui/blob/0de4db9eacb3f5c0c494e637a32acc947cca5494/src/assets/Sign_in.png)
+![Splash screen](https://github.com/sngrmvj/todo/blob/main/TodoUI/src/assets/Splashscreen.png)
+![Main Page](https://github.com/sngrmvj/todo/blob/main/TodoUI/src/assets/Intro.png)
+![Sign Up](https://github.com/sngrmvj/todo/blob/main/TodoUI/src/assets/signup.png)
+![Log In](https://github.com/sngrmvj/todo/blob/main/TodoUI/src/assets/Sign_in.png)
 ![Planners](https://github.com/sngrmvj/todo/blob/main/TodoUI/src/assets/planners.png)
-![My Profile](https://github.com/sngrmvj/todo-ui/blob/0de4db9eacb3f5c0c494e637a32acc947cca5494/src/assets/My%20profile.jpg)
-![Feedback](https://github.com/sngrmvj/todo-ui/blob/master/src/assets/feedback.png)
+![My Profile](https://github.com/sngrmvj/todo/blob/main/TodoUI/src/assets/My%20profile.jpg)
+![Feedback](https://github.com/sngrmvj/todo/blob/main/TodoUI/src/assets/feedback.png)
 
 
 ***
